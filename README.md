@@ -45,6 +45,10 @@ Currently working on:
 - **[coliee-2026-task2-legal-ir](https://github.com/TristanDao/coliee-2026-task2-legal-ir)** — Entailment-aware legal case retrieval pipeline (`DeBERTa-v3`) for COLIEE 2026 Task 2.
 - **[LegiSearch](https://github.com/TristanDao/LegiSearch)** — Vietnamese legal document search & Q&A system combining keyword and semantic retrieval with Streamlit UI.
 
+### 💻 Full-Stack AI Applications
+
+- **[personal-finance-chatbot-full](https://github.com/TristanDao/personal-finance-chatbot-full)** *(Team Lead)* — Full-stack personal finance management & AI chatbot built with FastAPI, React, TailwindCSS, and SQL Server.
+
 ---
 
 ## 📈 GitHub Stats
